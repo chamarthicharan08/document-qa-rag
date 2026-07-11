@@ -1,0 +1,25 @@
+Acme Robotics Employee Handbook (Sample Document)
+
+Leave Policy
+Full-time employees are entitled to 24 days of paid annual leave per calendar
+year, in addition to public holidays. Leave requests must be submitted at
+least 5 working days in advance through the internal HR portal. Unused leave
+of up to 5 days may be carried over into the next calendar year.
+
+Remote Work Policy
+Employees may work remotely up to 3 days per week, subject to manager
+approval. Teams that require in-person collaboration (e.g. hardware testing)
+may set stricter in-office requirements. All remote work requires a stable
+internet connection and availability during core hours, 10 AM to 4 PM local
+time.
+
+Expense Reimbursement
+Business expenses under 2,000 INR can be self-approved and submitted via the
+expense portal with a receipt. Expenses above this amount require prior
+manager approval. Reimbursements are processed within 10 business days of
+submission.
+
+Onboarding
+New employees go through a 2-week onboarding program covering company tools,
+security training, and a shadowing period with their assigned team. IT
+equipment (laptop, badge, accessories) is provided on day one.
